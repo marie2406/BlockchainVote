@@ -1,0 +1,386 @@
+.signup-header {
+  width: 58%; /* pour gerer la largeur des deux élements EN/FR */
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 20rem;  /* utiliser pour regler EN/FR */
+  position: absolute;
+  top: 0;
+  padding: 1rem 20rem ;
+ 
+}
+.login-link {
+  display: flex; /* Utilise Flexbox */
+  flex-direction: column; /* Aligne le contenu verticalement */
+  align-items: flex-end; /* Aligne à droite */
+  margin-left: 60%; /* Pousse le lien à l'extrême droite */
+   padding: 0%;
+}
+.signup-link {
+  display: flex; /* Utilise Flexbox */
+  flex-direction: column; /* Aligne le contenu verticalement */
+  align-items: flex-end; /* Aligne à droite */
+  margin-left: 60%; /* Pousse le lien à l'extrême droite */
+ padding: 0%;
+}
+
+/* Styles globaux */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Conteneur principal */
+.signup-background {
+  display: flex;
+  min-height: 100vh; /* Hauteur minimale */
+ 
+}
+
+.signup-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.9); /* Fond blanc semi-transparent */
+  padding: 2rem; /* gerer la grosseur du container */
+  border-radius: 12px;
+  /* width: 720px; */
+  height: 725px;/* la hauteur de notre formulaire */
+  max-width: 480px;/* la largeur de notre formulaire */
+  text-align: center; /* Alignement centré */
+}
+
+/* Styles pour le titre principal */
+h2 {
+  color: #343a40;
+  margin-bottom: .1rem; /* Espace sous le titre */
+}
+.signup-container h3{
+  text-align: center;
+  margin-bottom: -35px;
+  margin-left: 110px;
+}
+
+/* Styles pour le formulaire */
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  z-index: 0;
+  
+}
+
+label {
+  margin-bottom: 0.5rem; /* Moins d'espace sous les labels */
+ width: 100%;
+  
+}
+
+input {
+  padding: 0.5rem;
+  margin-bottom: 0,2rem; /* Espace entre les champs */
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+   width: 100%;
+}
+
+button {
+  padding: 0.75rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3; /* Couleur au survol */
+}
+
+small {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.8rem;
+  color: #6c757d; /* Couleur pour le texte d'aide */
+}
+
+.blue-link {
+  color: #007bff; /* Couleur bleue pour les liens */
+  text-decoration: none; /* Pas de soulignement */
+}
+
+.blue-link:hover {
+  text-decoration: underline; /* Soulignement au survol */
+}
+
+
+/* pour gerer les lowercase */
+.label-container {
+  display: flex;
+  flex-direction: column; /* Aligne en colonne */
+  margin-bottom: 15px; /* Espacement inférieur */
+}
+
+i {
+  color: #007bff; /* Couleur de l'icône */
+  font-size: 18px; /* Taille de l'icône */
+  cursor: pointer; /* Curseur pointeur sur le hover */
+  margin-left: 5px; /* Espace à gauche de l'icône */
+}
+
+.criteria-container {
+  display: flex; /* Utiliser Flexbox pour aligner les critères */
+  justify-content: space-between; /* Espace entre les éléments */
+  margin-top: 5px; /* Espace au-dessus des critères */
+}
+
+.criteria {
+  list-style-type: none; /* Supprime les puces */
+  padding: 0; /* Supprime le padding par défaut */
+  margin: 0; /* Supprime la marge par défaut */
+  color: #928f8f; /* Couleur verte pour les critères */
+  font-size: 14px; /* Taille de police pour les critères */
+}
+
+/* Media Queries pour Responsiveness */
+
+@media (max-width: 375px) {
+  .left-side {
+    display: none; /* Masque la partie gauche sur les petits écrans */
+  }
+
+  .signup-header {
+    padding: 1rem;
+    flex-direction: column; 
+     display: none;
+  }
+
+.login-link {
+  display: flex; /* Utilise Flexbox */
+  flex-direction: column; /* Aligne le contenu verticalement */
+  align-items: flex-end; /* Aligne à droite */
+  margin-left: 10%; /* Pousse le lien à l'extrême droite */
+  margin-right: 5%;
+ padding: 0%;
+}
+  }
+
+@media (max-width: 370px){
+  .left-side {
+    display: none; /* Masque la partie gauche sur les petits écrans */
+  }
+
+  .signup-header {
+    padding: 1rem;
+    flex-direction: column; 
+    display: none;
+  }
+
+.login-link {
+  display: flex; /* Utilise Flexbox */
+  flex-direction: column; /* Aligne le contenu verticalement */
+  align-items: flex-end; /* Aligne à droite */
+  margin-left: 10%; /* Pousse le lien à l'extrême droite */
+  margin-right: 5%;
+ padding: 0%;
+}
+  }
+  @media (max-width: 450px) {
+  .left-side {
+    display: none; /* Masque la partie gauche sur les petits écrans */
+  }
+
+  .signup-header {
+    padding: 1rem;
+    flex-direction: column; 
+    width: 99%;
+  }
+
+.login-link {
+  display: flex; /* Utilise Flexbox */
+  flex-direction: column; /* Aligne le contenu verticalement */
+  align-items: flex-end; /* Aligne à droite */
+  margin-left: 10%; /* Pousse le lien à l'extrême droite */
+  margin-right: 5%;
+ padding: 0%;
+}
+  }
+  @media (max-width: 680px) {
+  .left-side {
+    display: none; /* Masque la partie gauche sur les petits écrans */
+  }
+
+  .signup-header {
+    padding: 1rem;
+    flex-direction: column; 
+    width: 80%;
+  }
+
+.login-link {
+  display: flex; /* Utilise Flexbox */
+  flex-direction: column; /* Aligne le contenu verticalement */
+  align-items: flex-end; /* Aligne à droite */
+  margin-left: 10%; /* Pousse le lien à l'extrême droite */
+  margin-right: 5%;
+ padding: 0%;
+}
+  }
+
+@media (max-width: 768px) {
+  .left-side {
+    display: none; /* Masque la partie gauche sur les petits écrans */
+  }
+
+  .signup-header {
+    padding: 1rem;
+    flex-direction: column; 
+  }
+
+  .signup-container {
+    padding: 1rem; 
+    width: 90%; 
+    max-width: 100%; 
+  }
+
+  .signup-form{
+  overflow: cover;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.login-link{
+  margin-left: auto;
+  margin-top: -50px;
+}
+}
+
+@media (min-width: 601px) and (max-width: 768px) {
+  .signup-header {
+    padding: 1rem;
+    flex-direction: column; 
+  }
+
+  .left-side {
+    display: none; /* Masque la partie gauche sur les petits écrans */
+  }
+
+  .signup-container {
+    padding: 1rem; 
+    width: 90%; 
+    max-width: 100%; 
+  }
+
+  .signup-form{
+  overflow: cover;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.login-link{
+  margin-left: auto;
+  margin-top: -50px;
+}
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .signup-header {
+    padding: 1rem 5%; 
+  }
+
+  .signup-container {
+    width: 80%; 
+    max-width: 600px; 
+    overflow: hidden;
+  }
+  .signup-header {
+  width: 98%;
+  display: flex;
+  margin-top: 70px;
+  padding: 5rem 8rem ;
+  
+ 
+}
+.login-link {
+  display: flex; /* Utilise Flexbox */
+  flex-direction: column; /* Aligne le contenu verticalement */
+  align-items: flex-end; /* Aligne à droite */
+  margin-left: 10%; /* Pousse le lien à l'extrême droite */
+ padding: 0%;
+}
+}
+
+@media (min-width: 769px) and (max-width: 1440px) {
+  .signup-header {
+    padding: 1rem 5%; 
+  }
+
+  .signup-container {
+    width: 80%; 
+    max-width: 600px; 
+  }
+.signup-header {
+  width: 58%; /* pour gerer la largeur des deux élements EN/FR */
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 20rem;  /* utiliser pour regler EN/FR */
+  position: absolute;
+  top: 0;
+  padding: 1rem 20rem ;
+ 
+}
+.login-link {
+  display: flex; /* Utilise Flexbox */
+  flex-direction: column; /* Aligne le contenu verticalement */
+  align-items: flex-end; /* Aligne à droite */
+  margin-left: 60%; /* Pousse le lien à l'extrême droite */
+ padding: 0%;
+}
+
+}
+
+@media (min-width: 2560px) {
+.signup-header {
+  width: 98%;
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 20rem;  /* utiliser pour regler EN/FR */
+  position: absolute;
+  top: 0;
+  padding: 1rem 40rem ;
+ 
+}
+.login-link {
+  display: flex; /* Utilise Flexbox */
+  flex-direction: column; /* Aligne le contenu verticalement */
+  align-items: flex-end; /* Aligne à droite */
+  margin-left: 60%; /* Pousse le lien à l'extrême droite */
+ padding: 0%;
+}
+
+/* Styles globaux */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Côté droit pour le formulaire d'inscription */
+.signup-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.9); /* Fond blanc semi-transparent */
+   padding: 3rem; /* gerer la grosseur du container */
+  border-radius: 12px;
+  /* width: 720px; */
+  height: 725px;/* la hauteur de notre formulaire */
+  max-width: 480px;/* la largeur de notre formulaire */
+  text-align: center; /* Alignement centré */
+  overflow: hidden;
+}
+}
+/* 378*726 jusqu'à 420*726 */
+/* 668*726 élargir l'écart jusqu'à 762*726 */
+/* 774*726 et 1024 ET 2056 */

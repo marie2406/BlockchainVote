@@ -1,0 +1,243 @@
+.sidebar {
+    width: 350px;
+    /* largeur fixe pas trop grande */
+    background: white;
+    border-right: 1px solid #ddd;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    padding: 20px;
+    overflow-y: auto;
+    /* scroll si sidebar trop longue */
+}
+
+.sidebar-header {
+    padding: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    border-top: 1px solid #eaeaea;
+    /* Ligne de séparation */
+}
+
+.divider {
+    margin: 10px 0;
+    /* Espace autour de la ligne */
+    border: none;
+    border-top: 1px solid #eaeaea;
+    /* Ligne sous le logo */
+    margin-top: -15px;
+    /* Monte l'élément vers le haut */
+    margin-top: 10px;
+}
+
+.emodji i {
+    border: 1px solid transparent;
+    /* Bordure transparente par défaut */
+    background-color: #4899f0;
+    color: white;
+    margin-right: 8px;
+    /* Espace entre l'icône et le texte */
+    font-size: 22px;
+    /* Taille de l'icône */
+    margin-right: 8px;
+    /* Espace entre l'icône et le texte */
+}
+
+.emodji {
+    display: block;
+    align-items: center;
+    /* Centre verticalement le contenu */
+    color: #ffffff;
+    /* Couleur du texte */
+    padding: 15px;
+    /* Augmente l'espace autour du contenu */
+    border-radius: 12px;
+    /* Coins arrondis */
+    padding: 15px 20px;
+    margin-left: -170px;
+    /* pousser vers la gauche */
+    margin-top: -20px;
+    margin-bottom: 10px;
+}
+
+.sidebar-menu {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-menu li {
+    padding: 15px 20px;
+    /* Réduit l'espace entre le logo et les éléments */
+    cursor: pointer;
+    color: #666;
+    transition: background 0.3s;
+    display: flex;
+    align-items: center;
+}
+
+.sidebar-menu li i {
+    margin-right: 10px;
+    /* Espace entre l'icône et le texte */
+}
+
+.sidebar-menu li:hover {
+    background-color: #f0f0f0;
+    /* Couleur d'arrière-plan au survol */
+}
+
+.sidebar-menu .active {
+    background-color: #e0e0e0;
+    /* Couleur d'arrière-plan pour l'élément actif */
+    color: #0b59ad;
+    /* Couleur du texte */
+    font-weight: bold;
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    border-radius: 8px;
+    background-color: transparent;
+    /* Fond transparent par défaut */
+    color: #000;
+    /* Texte noir par défaut */
+    border-right: 4px solid transparent;
+    /* Bordure transparente par défaut */
+    transition: background 0.3s, border-color 0.3s, color 0.3s;
+    /* Animation pour le changement de style */
+}
+
+.menu-item i {
+    color: #000;
+    /* Icônes noires par défaut */
+}
+
+.menu-item.active {
+    background-color: #dcedff;
+    /* Couleur de fond pour l'élément actif */
+    color: #0b59ad;
+    /* Couleur du texte pour l'élément actif */
+    border-right: 4px solid #007BFF;
+    /* Bordure colorée pour l'élément actif */
+}
+
+.menu-item.active i {
+    color: #007BFF;
+    /* Icônes bleues pour l'élément actif */
+}
+
+.menu-item:hover {
+    background-color: #f0f0f0;
+    /* Couleur d'arrière-plan au survol */
+}
+
+.active-link {
+    color: #0b59ad;
+    /* Couleur du texte actif */
+}
+
+.inactive-link {
+    color: #000;
+    /* Couleur du texte inactif */
+}
+
+.sidebar-footer {
+    padding: 20px;
+    border-top: 1px solid #eaeaea;
+    /* Ligne de séparation */
+    display: flex;
+    flex-direction: column;
+    /* Aligne les éléments verticalement */
+    align-items: flex-start;
+    /* Aligne à gauche */
+    margin-top: 70px;
+    /* Espace supplémentaire au-dessus du bouton */
+}
+
+.sign-out {
+    background: transparent;
+    /* Aucun fond */
+    border: none;
+    /* Pas de bord */
+    color: #FF4C4C;
+    /* Couleur du texte rouge */
+    font-size: 16px;
+    font-weight: bold;
+    /* Met le texte en gras */
+    cursor: pointer;
+    /* Curseur en main */
+    margin-bottom: 10px;
+    /* Espace entre le bouton et les infos utilisateur */
+    outline: none;
+    /* Supprime le contour lors du focus */
+    margin-left: -15px;
+    /* Pousse vers la gauche */
+}
+
+.sign-out:hover {
+    background: transparent;
+    /* Pas de changement de fond au survol */
+    color: #FF4C4C;
+    /* Garde la couleur du texte */
+}
+
+.sign-out:focus {
+    outline: none;
+    /* Supprime le contour lors du focus */
+}
+
+.sign-out i {
+    color: #FF4C4C;
+    /* Couleur rouge pour l'icône */
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    /* Centre verticalement les éléments */
+}
+
+.user-avatar {
+    background-color: #007BFF;
+    /* Couleur de fond pour l'avatar */
+    color: #ffffff;
+    /* Couleur du texte en blanc */
+    width: 40px;
+    /* Largeur de l'avatar */
+    height: 40px;
+    /* Hauteur de l'avatar */
+    border-radius: 50%;
+    /* Arrondi pour faire un cercle */
+    display: flex;
+    justify-content: center;
+    /* Centre l'initiale */
+    align-items: center;
+    /* Centre l'initiale */
+    margin-right: 10px;
+    /* Espace entre l'avatar et le texte */
+}
+
+.user-details .user-name {
+    font-weight: bold;
+    /* Met en gras le nom */
+}
+
+.user-details .user-email {
+    color: #666;
+    /* Couleur grise pour l'email */
+    font-size: 14px;
+    /* Taille de la police pour l'email */
+}
+
+@media screen and (max-width: 768px) {
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        border-right: none;
+    }
+}

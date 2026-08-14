@@ -1,0 +1,229 @@
+/* Styles pour la liste des fonctionnalités */
+
+.feature-list {
+    position: absolute;
+    bottom: 50%;
+    /* Positionne la liste légèrement plus haut */
+    left: 20px;
+    /* Espace à gauche */
+    right: 20px;
+    /* Espace à droite */
+    z-index: 3;
+    /* Au-dessus de l'overlay */
+    padding: 20px;
+    /* Espace intérieur */
+    color: white;
+    /* Couleur du texte */
+    border-radius: 10px;
+    /* Arrondi pour un aspect plus doux */
+}
+
+.feature-item {
+    display: flex;
+    /* Utilisation de Flexbox pour les éléments de fonction */
+    align-items: flex-start;
+    /* Aligne le texte et l'icône en haut */
+    margin: 25px 0;
+    /* Marge autour des éléments */
+}
+
+.feature-icon {
+    width: 20px;
+    /* Largeur de l'icône */
+    height: 20px;
+    /* Hauteur de l'icône */
+    background-color: #f9f9fa;
+    /* Fond clair pour l'icône */
+    border-radius: 8px;
+    /* Coins arrondis */
+    display: flex;
+    /* Centrer l'icône */
+    align-items: center;
+    /* Centrer verticalement */
+    justify-content: center;
+    /* Centrer horizontalement */
+    margin-right: 0;
+    /* Réduit la marge entre l'icône et le titre */
+    margin-top: 0;
+}
+
+.feature-title {
+    font-weight: bold;
+    /* Titre en gras */
+    font-size: 4rem;
+    margin-top: 0;
+    /* Pas de marge pour garder l'alignement */
+    margin-left: 1px;
+    /* Suppression de l'espace à gauche pour rapprocher le titre */
+}
+
+.feature-desc {
+    color: rgba(229, 231, 235, 1);
+    /* Couleur gris clair */
+    font-size: 0.675rem;
+    /* Réduit la taille de police pour la description */
+    margin-top: 4px;
+    /* Espace au-dessus de la description */
+    white-space: nowrap;
+    /* Empêche le retour à la ligne */
+    width: 624px;
+    height: 72px;
+}
+
+.font-semibold {
+    font-weight: 600;
+    /* Gras */
+    color: #fafbfc;
+    /* Couleur du titre */
+    display: flex;
+    /* Centrer l'icône */
+    align-items: center;
+    /* Centrer verticalement */
+    justify-content: center;
+    /* Centrer horizontalement */
+    margin-right: 95px;
+    /* Marge entre l'icône et le texte */
+}
+
+.text-gray-200 {
+    color: #ffffff;
+    /* Couleur grise pour la description */
+    display: flex;
+    /* Centrer l'icône */
+    align-items: center;
+    /* Centrer verticalement */
+    justify-content: left;
+    /* Centrer horizontalement */
+    margin-right: 10px;
+    /* Marge entre l'icône et le texte */
+    margin-bottom: 10px;
+}
+
+
+/* Styles pour la sidebar */
+
+.logo {
+    color: white;
+    padding: 20px 0;
+    display: flex;
+    flex-direction: row;
+    /* Aligner en ligne */
+    align-items: center;
+    /* Centrer verticalement */
+    margin-bottom: 5px;
+    margin-left: -30px;
+    /* Pousse le logo vers la gauche */
+    position: relative;
+    /* Permet le positionnement relatif */
+    top: -95px;
+    /* pour le monter sans affecter les autres éléments */
+}
+
+.logo i {
+    width: 25px;
+    height: 25px;
+    background-color: white;
+    border-radius: 4px;
+    border: 1px solid white;
+    /* Ajoute une couleur de bordure */
+    margin-right: 18px;
+    /* Espace entre l'icône et le texte */
+}
+
+.bureau i {
+    padding-bottom: 0px;
+    /* Ajoute de l'espace en bas */
+    margin-top: -20px;
+    /* Monte légèrement l'image */
+    float: left;
+    /* Permet de flotter à gauche */
+    font-size: 45px;
+    /* Augmente la taille de l'icône */
+    color: white;
+    /* Ajuste la couleur */
+    width: 30px;
+    height: 40px;
+    color: white;
+    margin-left: -20px;
+    margin-right: 40px;
+    margin-bottom: -100%;
+    padding: 0px;
+    display: flex;
+    align-items: center;
+}
+
+
+/* .feature-list img{ */
+
+
+/*pour ajuster la taille de l'image(bureau)*/
+
+
+/* } */
+
+.sidebar h4 {
+    font-size: 1.6rem;
+    /* Taille de police pour CMP */
+    margin: 0;
+    /* Pas de marge */
+    color: white;
+    /* Couleur du texte CMP */
+    font-weight: bold;
+    /* Mettre CMP en gras */
+    text-align: left;
+    /* Alignement à gauche */
+    width: 468px;
+    height: 32px;
+    margin-top: -50px;
+    /* Monte légèrement l'image */
+}
+
+.campaign {
+    margin-top: 0%;
+    /* Ajuste cette valeur pour descendre plus ou moins */
+    padding: 20px;
+    /* Espacement autour du contenu de la campagne */
+    background-color: #f5f5f5;
+    /* Couleur de fond pour la section campagne */
+    flex: 1;
+}
+
+.campaign-title {
+    font-size: 200%;
+    color: white;
+    /* Utiliser une couleur sombre pour le texte de campagne */
+    font-weight: bold;
+    text-align: left;
+    /* Alignement à gauche */
+    /* margin-bottom: -5px; */
+    font-family: Roboto;
+    width: 400px;
+    height: 100px;
+}
+
+.campaign-description {
+    color: rgb(255, 252, 252);
+    /* Couleur grise pour la description */
+    text-align: left;
+    /* Alignement à gauche */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: normal;
+    font-size: 100%;
+    margin-top: 20px;
+    margin-left: 60px;
+}
+
+
+/* Media Queries pour Responsiveness */
+
+@media (max-width: 768px) {
+    /* Téléphones */
+    .feature-list {
+        display: none;
+        /* Masque la liste des fonctionnalités */
+    }
+    .sidebar {
+        display: none;
+        /* Masque la sidebar sur les petits écrans */
+    }
+}

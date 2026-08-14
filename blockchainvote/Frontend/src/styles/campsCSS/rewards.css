@@ -1,0 +1,55 @@
+.rewards-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    border: 2px dashed #ccc; /* Bordure en pointillé */
+    border-radius: 8px;
+    /* margin: 20px; */
+    width: 97%;
+    height: 400px;
+    margin-top: 10px;
+}
+
+.rewards-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    margin-top: 3%;
+}
+.rewards-header h1 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #343a40; /* Couleur du texte */
+}
+
+.rewards-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.rewards-content {
+    text-align: center;
+}
+
+.rewards-content p {
+    margin: 10px 0;
+    color: #666; /* Couleur du texte secondaire */
+}
+
+.add-reward-button {
+    padding: 10px 20px;
+    background-color: #007bff; /* Couleur de fond du bouton */
+    color: white; /* Couleur du texte */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.add-reward-button:hover {
+    background-color: #0056b3; /* Couleur au survol */
+}

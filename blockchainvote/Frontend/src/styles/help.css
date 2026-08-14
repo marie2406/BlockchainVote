@@ -1,0 +1,195 @@
+/* ========== HELP PAGE ========== */
+
+
+/* WRAPPER : centre + scroll */
+
+.help-wrapper {
+    width: 100%;
+    height: 100%;
+    margin-left: 50px;
+    display: flex;
+    justify-content: center;
+    padding: 30px 0;
+    max-height: 100vh;
+    overflow-y: auto;
+}
+
+
+/* Zentra max width */
+
+.content-centered {
+    width: 100%;
+    max-width: 850px;
+}
+
+.help-page {
+    padding: 40px;
+    animation: fadeIn 0.4s ease;
+    margin-left: 400px;
+    max-width: 800px;
+    overflow-y: auto;
+}
+
+.help-header h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.help-header p {
+    margin-top: 5px;
+    color: #555;
+}
+
+
+/* ========== CONTENT LAYOUT ========== */
+
+.help-content {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+
+/* ========== CARDS ========== */
+
+.help-card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    transition: 0.2s ease;
+}
+
+.help-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+}
+
+.help-card h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.3rem;
+    margin-bottom: 18px;
+}
+
+.icon {
+    color: #4a4aff;
+}
+
+
+/* ========== FAQ ========== */
+
+.faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.faq-item {
+    border: 1px solid #eee;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.faq-question {
+    padding: 15px;
+    background: #f9f9f9;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 600;
+}
+
+.faq-question:hover {
+    background: #f1f1ff;
+}
+
+.arrow {
+    transition: transform 0.3s;
+}
+
+.arrow.open {
+    transform: rotate(180deg);
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    background: white;
+    padding: 0 15px;
+    transition: max-height 0.3s ease, padding 0.3s;
+}
+
+.faq-answer.show {
+    max-height: 200px;
+    padding: 15px;
+}
+
+
+/* ========== CONTACT CARD ========== */
+
+.contact-card {
+    text-align: center;
+}
+
+.contact-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #4a4aff;
+    padding: 12px 20px;
+    border-radius: 10px;
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    margin-top: 15px;
+    transition: 0.2s;
+}
+
+.contact-btn:hover {
+    background: #3939e6;
+    transform: scale(1.03);
+}
+
+
+/* ========== DOCUMENTATION LIST ========== */
+
+.doc-list {
+    list-style: none;
+    padding: 0;
+}
+
+.doc-list li {
+    margin-bottom: 10px;
+}
+
+.doc-list a {
+    color: #4a4aff;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.doc-list a:hover {
+    text-decoration: underline;
+}
+
+
+/* ========== ANIMATION ========== */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,64 @@
+.edit-campaign-container {
+    display: flex;
+    align-items: center; /* Aligne les éléments au centre verticalement */
+    padding: 20px; /* Espace autour du contenu */
+    margin-top: -15px;
+}
+
+.back-navigation {
+    margin-right: 10px; /* Espace à droite pour la séparation */
+}
+
+.back-button {
+    background: none;
+    border: none;
+    color: #007BFF; /* Couleur du texte */
+    cursor: pointer;
+    font-size: 14px; /* Taille de la police */
+}
+
+.separator {
+    margin: 0 10px; /* Espacement autour du séparateur */
+    color: #666; /* Couleur du séparateur */
+}
+
+.edit-title {
+    display: flex;
+    flex-direction: column; /* Aligne le titre et la description verticalement */
+    margin-left: 20px;
+}
+
+.edit-title h1 {
+    font-size: 24px; /* Taille du titre */
+    margin: 0; /* Supprime la marge par défaut */
+    color: #333; /* Couleur du titre */
+}
+
+.edit-title p {
+    font-size: 16px; /* Taille de la description */
+    color: #666; /* Couleur de la description */
+    margin: 5px 0 0; /* Espace au-dessus de la description */
+}
+.back-button:hover {
+    background-color: #c7ccce; /* Couleur verte au survol */
+}
+.divid{
+    border-top: 1px solid #d61414; /* Ligne de séparation */
+    margin: 10px 0; /* Espace autour de la ligne */
+  border: none;
+  margin-top: -15px; /* Monte l'élément vers le haut */
+  margin-top: 10px;
+  .divid {
+    border-top: 1px solid rgba(214, 20, 20, 0.5); /* Ligne de séparation avec opacité */
+    margin: 10px 0; /* Espace autour de la ligne */
+    width: 100%; /* Prend toute la largeur disponible */
+}
+}
+
+
+
+
+
+
+
+

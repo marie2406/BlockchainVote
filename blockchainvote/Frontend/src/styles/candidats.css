@@ -1,0 +1,214 @@
+/* ============================
+   CONTENEUR PRINCIPAL
+   ============================ */
+
+.candidates-wrapper {
+    margin-left: 300px;
+    /* largeur du sidebar */
+    padding: 30px;
+    height: 100vh;
+    overflow-y: auto;
+    /* Scroll vertical */
+    box-sizing: border-box;
+}
+
+.candidates-admin {
+    max-width: 1200px;
+    margin: 0 auto;
+    /* centrage horizontal */
+    padding-bottom: 40px;
+}
+
+
+/* ============================
+   TITRES
+   ============================ */
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 32px;
+    color: #0b2545;
+    font-weight: 800;
+}
+
+h2 {
+    text-align: center;
+    color: #0b2545;
+    margin-top: 30px;
+    font-weight: 700;
+}
+
+
+/* ============================
+   CARD (FORMULAIRE)
+   ============================ */
+
+.card {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 14px;
+    max-width: 800px;
+    margin: auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+    border: 1px solid #e8e8e8;
+}
+
+
+/* INPUTS DU FORMULAIRE */
+
+.add-candidate input,
+.add-candidate textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #cdd3dd;
+    background: #f8f9fc;
+    font-size: 15px;
+}
+
+.add-candidate textarea {
+    min-height: 100px;
+}
+
+.add-candidate label {
+    font-weight: 600;
+    margin-top: 12px;
+    display: block;
+    color: #0b2545;
+}
+
+
+/* BUTTON */
+
+button {
+    background-color: #0066ff;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    font-size: 15px;
+    width: 100%;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background-color: #004fcc;
+}
+
+.delete-btn {
+    background-color: #d62828;
+}
+
+.delete-btn:hover {
+    background-color: #b71e1e;
+}
+
+
+/* ============================
+   BARRE DE FILTRE
+   ============================ */
+
+.filter-bar {
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+.filter-bar input {
+    width: 100%;
+    padding: 14px;
+    border-radius: 8px;
+    border: 1px solid #c6c6c6;
+    background: #f4f6fa;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+.filter-bar input:focus {
+    border-color: #0066ff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 102, 255, 0.4);
+}
+
+
+/* ============================
+   TABLEAU
+   ============================ */
+
+.table-wrapper {
+    max-width: 94%;
+    margin: auto;
+    max-height: 350px;
+    overflow-y: auto;
+    border-radius: 12px;
+    border: 1px solid #e0e0e0;
+    background: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+/* scrollbar */
+
+.table-wrapper::-webkit-scrollbar {
+    width: 8px;
+}
+
+.table-wrapper::-webkit-scrollbar-thumb {
+    background: #0b2545;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #0b2545;
+    color: white;
+    padding: 14px;
+    text-align: left;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+td {
+    padding: 14px;
+    background-color: #fdfdfd;
+    border-bottom: 1px solid #ececec;
+}
+
+
+/* ============================
+   IMAGES D'IDENTITÉ
+   ============================ */
+
+.doc-img {
+    width: 85px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #d1d1d1;
+}
+
+.no-img {
+    color: #888;
+    font-style: italic;
+}
+
+.cancel-btn {
+    margin-top: 10px;
+    background-color: #999;
+    color: white;
+    padding: 12px;
+    border-radius: 6px;
+    width: 100%;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.cancel-btn:hover {
+    background-color: #777;
+}

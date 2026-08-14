@@ -1,0 +1,17 @@
+.signup-header {
+  width: 58%; /* pour gerer la largeur des deux élements EN/FR */
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 20rem;  /* utiliser pour regler EN/FR */
+  position: absolute;
+  top: 0;
+  padding: 1rem 20rem ;
+ 
+}
+.login-link {
+  display: flex; /* Utilise Flexbox */
+  flex-direction: column; /* Aligne le contenu verticalement */
+  align-items: flex-end; /* Aligne à droite */
+  margin-left: 60%; /* Pousse le lien à l'extrême droite */
+ padding: 0%;
+}

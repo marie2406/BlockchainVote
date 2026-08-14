@@ -1,0 +1,83 @@
+.back-navigation {
+    margin-bottom: 10px;
+}
+
+.back-button {
+    background-color: transparent;
+    border: none;
+    color: #007bff;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.separator {
+    margin: 0 10px;
+}
+
+.edit-title {
+    margin-bottom: 10px;
+}
+
+.status {
+    margin-bottom: 20px;
+}
+
+.status-indicator {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    color: rgb(5, 138, 34);
+}
+
+.status-indicator.active {
+    background-color: #95eca9; /* Vert pour "Active" */
+}
+
+.button-container {
+    display: flex;
+    gap: 10px;
+
+   
+    margin-top: 10px;
+}
+
+.edit-button {
+    background-color: #007bff; /* Bleu */
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    
+}
+
+.divid {
+    margin-top: 20px;
+    border-top: 1px solid #ddd;
+}
+
+.edit-campaign-container{
+    margin-top: -10px;
+}
+
+.left-section {
+    display: flex;
+    align-items: center; /* Aligne les éléments à l'intérieur */
+}
+
+.right-section {
+    display: flex;
+    gap: 10px; /* Espace entre les boutons */
+}
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,87 @@
+.stats {
+  display: flex;
+  margin-bottom: 20px;
+  margin-right: 5rem; /* Espace entre l'icône et le texte */
+  justify-content: space-between; /* Espace uniforme entre les éléments */
+  width: 100%; /* S'assurer que le conteneur prend toute la largeur */
+  box-sizing: border-box; /* Inclut padding et bordures dans la largeur totale */
+  overflow: hidden; /* Évite que les éléments débordent */
+
+}
+.stat-card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: relative;
+  margin-right: 20px; /* Ajout d'espace entre les cartes */
+  width: 210px;
+  height: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+ flex: 1 0 20%; /* Chaque carte occupe 20% de la largeur du conteneur */
+  margin: 10px; /* Espacement entre les cartes */
+  padding: 20px; /* Espacement interne */
+  min-width: 150px; /* Largeur minimale pour éviter que les cartes deviennent trop petites */
+}
+.stat-card:hover .count {
+  color: #3498db; /* Changement de couleur au survol */
+}
+.stat-icon {
+position: absolute;
+width: 50px;
+height: 50px;
+text-align: center;
+margin-top: 20px;
+background-color: #c1daf5;
+border-radius: 10px;
+top: 20px; 
+right: 24px; 
+display: flex;
+justify-content: center;
+align-items: center;
+transition: transform 0.3s ease; /* Transition douce pour le mouvement */
+}
+
+/* Classes pour le déplacement */
+.move-right {
+  right: 2px; /* Ajustez pour déplacer à droite */
+}
+
+.move-left {
+  left: 10px; /* Ajustez pour déplacer à gauche */
+}
+
+.move-up {
+  top: 20px;  /* Ajustez pour déplacer vers le haut */
+}
+
+.move-down {
+  bottom: 10px; /* Ajustez pour déplacer vers le bas */
+}
+
+.count {
+  font-size: 32px;
+  font-weight: bold;
+  margin: 16px 0 8px 0;
+  color: #2c3e50;
+  transition: all 0.3s ease;
+}
+
+.special-count {
+   margin-bottom: 30px;
+}
+
+.percentage {
+  color: #2ecc71;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+h2 {
+  margin: 0;
+  font-size: 16px;
+  color: #555;
+  font-weight: 500;
+}

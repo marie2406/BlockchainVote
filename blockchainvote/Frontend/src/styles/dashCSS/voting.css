@@ -1,0 +1,304 @@
+.voting-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    max-width: 1100px;
+    margin: 40px auto;
+    margin-left: 400px;
+    background: #f4fbff;
+    border-radius: 20px;
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', sans-serif;
+    max-height: 600px;
+    overflow-y: auto;
+}
+
+.vote-title {
+    font-size: 2.4rem;
+    color: #007bff;
+    margin-bottom: 30px;
+}
+
+
+/* CANDIDATS */
+
+.candidate-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    width: 100%;
+}
+
+.candidate {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+    border: 2px solid transparent;
+}
+
+.candidate.selected {
+    border-color: #007bff;
+    box-shadow: 0 15px 25px rgba(0, 123, 255, 0.3);
+}
+
+
+/* PHOTO agrandie + cercle bleu plus large */
+
+.candidate img {
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 10px solid #007bff;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 25px rgba(0, 123, 255, 0.35);
+}
+
+
+/* TEXTE */
+
+.candidate h2 {
+    margin: 10px 0;
+    font-size: 1.6rem;
+    color: #333;
+}
+
+.candidate p {
+    font-size: 0.95rem;
+    color: #555;
+}
+
+
+/* RADIO */
+
+.candidate input[type="radio"] {
+    margin-top: 15px;
+    transform: scale(1.5);
+}
+
+
+/* BOUTON VOTE */
+
+.vote-form {
+    margin-top: 20px;
+    padding: 30px 25px;
+    border-radius: 12px;
+    background-color: #d9f0fc;
+    /* bleu clair doux */
+    max-width: 400px;
+    width: 100%;
+    box-sizing: border-box;
+    box-shadow: 0 4px 20px rgba(0, 123, 255, 0.15);
+}
+
+.vote-form h3 {
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #1a1a1a;
+    text-align: left;
+}
+
+.vote-form input[type="text"],
+.vote-form input[type="email"],
+.vote-form textarea {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    border: 1.8px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+    resize: vertical;
+}
+
+.vote-form input[type="text"]:focus,
+.vote-form input[type="email"]:focus,
+.vote-form textarea:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 6px rgba(0, 123, 255, 0.5);
+}
+
+.vote-form textarea {
+    min-height: 90px;
+    max-height: 150px;
+    resize: vertical;
+    text-align: left;
+    margin-left: 2px;
+}
+
+.vote-form label.photo-label {
+    display: block;
+    margin-bottom: 15px;
+    font-weight: 600;
+    color: #222;
+    text-align: left;
+}
+
+.vote-form input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1.8px solid #007bff;
+    background-color: #e9f5ff;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.vote-form input[type="file"]:hover {
+    background-color: #d0e8ff;
+}
+
+.vote-form .confirm-button {
+    display: block;
+    width: 100%;
+    margin-top: 15px;
+    background-color: #28a745;
+    color: white;
+    padding: 12px 0;
+    border: none;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.vote-form .confirm-button:hover {
+    background-color: #1e7e34;
+}
+
+
+/* Bouton dans chaque carte candidat */
+
+.select-button {
+    margin-top: 15px;
+    padding: 10px 25px;
+    font-size: 1rem;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.select-button:hover:not(:disabled) {
+    background-color: #0056b3;
+    transform: scale(1.05);
+}
+
+.select-button:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+}
+
+
+/* Description plus petite */
+
+.small-description {
+    width: 500px;
+    height: 150px;
+    resize: 100%;
+    border-radius: 8px;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+
+/* --- OVERLAY --- */
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    /* Fond semi-transparent */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-box {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    width: 500px;
+    max-width: 90%;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.modal-box input,
+.modal-box textarea {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.modal-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.confirm-button {
+    background-color: #4caf50;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.modal-cancel {
+    background-color: #f44336;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.confirm-text {
+    display: flex;
+    justify-content: center;
+    /* centre horizontalement le texte /
+align-items: center;
+/ aligne verticalement si besoin /
+font-size: 16px;
+margin: 20px 0;
+text-align: center;
+/ assure que le texte ne déborde pas */
+}
+
+.confirm-text strong {
+    margin-left: 5px;
+    color: #0a0a0a;
+    margin-top: 3px;
+    /* ou une couleur qui ressort */
+}
+
+
+/* Animation */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.92);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}

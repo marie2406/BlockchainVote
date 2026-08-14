@@ -1,0 +1,385 @@
+/* src/styles/Elections.css */
+
+
+/* Styles pour la page des élections */
+
+
+/* Styles pour la modal */
+
+.modal {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    margin: auto;
+    overflow-y: auto;
+    max-height: 80vh;
+}
+
+.modal h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #333;
+}
+
+.modal-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    /* Centrer le bouton */
+    margin-top: 20px;
+}
+
+.close-button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    /* Couleur du bouton */
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.close-button:hover {
+    background-color: #0056b3;
+    /* Couleur au survol */
+}
+
+.overlay {
+    background: rgba(0, 0, 0, 0.7);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* .modal {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: auto;
+    position: relative;
+}
+
+.modal h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #333;
+}
+
+.overlay {
+    background: rgba(0, 0, 0, 0.7);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+} */
+
+
+/* FORMULAIRE MODALE/ALERTE */
+
+body {
+    background: #f0f0f0;
+    /* Fond général de la page */
+    width: 100%;
+    margin-left: 600px;
+    overflow-y: auto;
+}
+
+.election-form-container {
+    background: #ffffff;
+    /* Fond unique pour le formulaire */
+    padding: 30px;
+    /* Augmentation du padding */
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 0px auto;
+    /* Centrage vertical et horizontal */
+}
+
+.election-form-container h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    /* Réduction de l'espace sous le titre */
+    color: #333;
+    font-size: 24px;
+    /* Taille du titre */
+}
+
+.election-form {
+    display: flex;
+    width: 1600px;
+    height: 1000px;
+    flex-direction: column;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.election-form label {
+    margin-top: 15px;
+    /* Ajout d'un espace au-dessus de chaque label */
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+    margin-left: 1px;
+}
+
+.election-form input,
+.election-form textarea {
+    padding: 10px;
+    margin-bottom: 15px;
+    /* Espace entre les champs du formulaire */
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 15px;
+    max-width: 450px;
+    margin-left: 1px;
+    transition: border-color 0.3s;
+}
+
+.election-form input:focus,
+.election-form textarea:focus {
+    border-color: #007BFF;
+    /* Couleur de surbrillance */
+    outline: none;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+}
+
+.submit-button {
+    background: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.submit-button:hover {
+    background: #0056b3;
+}
+
+.cancel-button {
+    background: #ddd;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+.cancel-button:hover {
+    background: #ccc;
+}
+
+
+/* src/styles/Elections.css */
+
+.elections-page {
+    padding: 90px;
+    max-width: 660px;
+    margin: -40px auto;
+    overflow-y: auto;
+    animation: fadeIn 0.4s ease;
+    max-height: 100vh;
+    margin-left: 450px;
+}
+
+.elections-header {
+    text-align: center;
+}
+
+.create-btn {
+    margin-top: 20px;
+    padding: 10px 18px;
+    background: #4a4aff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.create-btn:hover {
+    background: #3838e0;
+}
+
+.elections-list {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 35px;
+    justify-items: center;
+    /* Ajout du défilement ici si nécessaire */
+    max-height: 60vh;
+    /* Ajustez la hauteur pour permettre le défilement */
+}
+
+
+/* Votre autre CSS ici */
+
+
+/* ========= CARD ========= */
+
+.election-card {
+    background: #fff;
+    padding: 25px;
+    width: 100%;
+    max-width: 420px;
+    border-radius: 14px;
+    border-left: 5px solid #4a4aff;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+    transition: 0.25s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.election-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 26px rgba(0, 0, 0, 0.14);
+}
+
+.election-card h2 {
+    font-size: 1.3rem;
+    margin: 0;
+}
+
+
+/* ========= INFO ========= */
+
+.election-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.election-info p {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.icon {
+    color: #4a4aff;
+}
+
+
+/* ========= BADGES ========= */
+
+.badge {
+    padding: 7px 14px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.badge.upcoming {
+    background: #e5f0ff;
+    color: #256dff;
+}
+
+.badge.finished {
+    background: #ffe8e5;
+    color: #d82b2b;
+}
+
+
+/* ========= ACTION BUTTONS ========= */
+
+.election-actions {
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.details-btn,
+.edit-btn {
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.details-btn {
+    background: #4a4aff;
+    color: white;
+}
+
+.details-btn:hover {
+    background: #3838e0;
+}
+
+.edit-btn {
+    background: #f1f1f1;
+    color: #333;
+}
+
+.edit-btn:hover {
+    background: #e3e3e3;
+}
+
+
+/* ========= ANIMATION ========= */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,64 @@
+.participant-management {
+    background-color: #f8f9fa; /* Couleur de fond similaire */
+    padding: 20px; /* Espacement autour du contenu */
+    border-radius: 8px; /* Coins arrondis */
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1); /* Ombre légère */
+}
+
+.participant-management h2 {
+    margin: 0; /* Supprime les marges par défaut */
+    font-size: 20px; /* Taille de la police */
+    color: #343a40; /* Couleur du texte */
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+.searcontainer {
+    display: flex; /* Alignement horizontal */
+    margin-top: -30px; /* Espacement au-dessus de la barre de recherche */
+}
+
+.searinput {
+    flex: 1; /* Prend tout l'espace disponible */
+    padding: 10px; /* Espacement interne */
+    border: 1px solid #ced4da; /* Bordure grise */
+    border-radius: 4px; /* Coins arrondis */
+    margin-right: 10px; /* Espacement entre l'input et le bouton */
+}
+
+.stbutton {
+    padding: 10px 20px; /* Espacement interne */
+    border: 1px solid #ced4da; /* Bordure grise */
+    border-radius: 4px; /* Coins arrondis */
+    background-color: rgb(238, 236, 236); /* Couleur de fond blanche */
+    color: black;
+    cursor: pointer; /* Curseur de la souris */
+    margin-left: 10px; /* Espace entre le champ de recherche et le bouton */
+    transition: background-color 0.3s; /* Transition pour l'effet de survol */
+}
+
+.stbutton:hover {
+    background-color: #e9ecef; /* Couleur de fond au survol */
+}
+
+.searcontainer {
+    position: relative; /* Positionner le conteneur relativement */
+    width: 40%; /* Largeur du conteneur de recherche */
+    margin-left: 60%; /* Marge à gauche */
+}
+
+.search-icon {
+    position: absolute; /* Positionner l'icône absolument */
+    left: 15px; /* Position horizontale de l'icône */
+    top: 50%; /* Centrer verticalement l'icône */
+    transform: translateY(-50%); /* Ajuster la position verticale */
+    color: #aaa; /* Couleur de l'icône */
+}
+
+.statuSelect {
+    margin-left: 10px; /* Espace entre le dropdown et l'icône */
+    padding: 5px; /* Espace intérieur */
+    border-radius: 5px; /* Coins arrondis */
+    border: 1px solid #ccc; /* Bordure */
+    font-size: 14px; /* Taille de police */
+}

@@ -1,0 +1,48 @@
+/* Côté gauche avec image de fond */
+
+.left-side {
+    position: relative;
+    flex: 1;
+    background-image: url('src/assets/VOTE.jpg');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    max-width: 550px;
+    /* jouer ici; */
+    /* Ancien: margin: 0 auto; */
+    margin: 0;
+    margin-right: 15%;
+    /* jouer ici; */
+    border: 1px solid #ccc;
+    overflow: hidden;
+}
+
+
+/* Couche de fond sombre */
+
+.background-overlay {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    /* Couleur de superposition */
+    z-index: 0;
+    /* En bas */
+}
+
+
+/* Contenu à superposer sur la couche de fond */
+
+.content {
+    position: relative;
+    z-index: 10;
+    /* Au-dessus de la couche de fond */
+    padding: 2rem;
+    /* Espace intérieur */
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    /* Prend toute la hauteur */
+}

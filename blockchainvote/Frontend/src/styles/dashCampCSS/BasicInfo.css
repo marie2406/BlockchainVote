@@ -1,0 +1,33 @@
+.basic-info-container {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin: 20px 0;
+    width: 520px;
+    height: 200px;
+    margin-top: -21.5%;
+    margin-left: 52%;
+}
+
+.basic-info-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.info-label {
+    font-size: 16px;
+    color: #555555;
+}
+
+.info-value {
+    font-size: 16px;
+    font-weight: bold;
+}

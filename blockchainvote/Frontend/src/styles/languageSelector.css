@@ -1,0 +1,26 @@
+/* Styles pour le sélecteur de langue */
+.language-selector {
+  display: flex; /* Aligne horizontalement les éléments */
+  margin-bottom: 1rem; /* Espace sous le sélecteur de langue */
+}
+
+.language-option {
+  cursor: pointer; /* Curseur pointer pour les options de langue */
+  padding: 5px 10px; /* Rembourrage autour du texte */
+  border: 1px solid transparent; /* Bordure transparente par défaut */
+  border-radius: 5px; /* Coins arrondis */
+  transition: border-color 0.3s; /* Transition douce pour la couleur de bordure */
+}
+
+.language-option:hover {
+  border-color: #007bff; /* Couleur de bordure au survol */
+}
+
+.language-option.active {
+  border-color: #007bff; /* Couleur de bordure active */
+  background-color: rgba(0, 123, 255, 0.1); /* Fond léger pour l'option sélectionnée */
+  font-weight: bold; /* ou une autre mise en forme */
+  color: blue; /* ou une autre couleur */
+}
+
+

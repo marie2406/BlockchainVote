@@ -1,0 +1,68 @@
+.footar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+  background-color: #ffffff;
+  border-top: 1px solid #ddd;
+  width: 100%; /* Ajustez cette valeur selon vos besoins */
+  max-width: 1170px; /* Ajustez cette valeur pour correspondre à la largeur de l'image */
+  margin: 0 auto; /* Centre le footer sur la page */
+}
+
+.results-info {
+  font-size: 14px;
+  color: #555;
+  margin-right: 690px;
+  margin-right: 650px; /* Espace à gauche */
+}
+
+.show-per-page {
+  display: flex;
+  align-items: center;
+}
+
+.show-per-page label,
+.show-per-page select,
+.show-per-page span {
+  margin: 0 5px;
+}
+
+.show-per-page select {
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+}
+
+.nav-button {
+  border: 1px solid #ccc;
+  background-color: white;
+  color: #0f0202;
+  padding: 5px 10px;
+  cursor: pointer;
+  margin: 0 5px;
+  border-radius: 4px;
+}
+
+.nav-button:disabled {
+  background-color: #e9ecef;
+  cursor: not-allowed;
+}
+
+.current-page {
+  border: 1px solid #007bff;
+  border-radius: 4px;
+  padding: 5px 10px;
+  margin: 0 5px;
+  background-color: #007bff; /* Couleur pour le numéro actif */
+  color: white; /* Couleur du texte pour le numéro actif */
+  /* margin: 0 6px;
+  font-weight: bold; */
+}
+
+

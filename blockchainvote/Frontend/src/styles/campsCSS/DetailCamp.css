@@ -1,0 +1,51 @@
+
+.campaign-details {
+  padding: 15px;
+}
+
+.hed{
+    margin-right: 80%;
+    margin-top: 3%;
+}
+.end{
+    background-color: white;
+    border-radius: 12px;
+}
+
+.detail-item {
+  display: flex; /* Utiliser flexbox pour l'alignement */
+  flex-direction: column; /* Disposition en colonne */
+  margin-bottom: 12px; /* Espacement entre les lignes */
+  font-size: 14px; /* Taille de la police */
+  
+  text-align: center; /* Centrer le texte */
+  flex: 1; /* Équilibrer la largeur de chaque élément */
+}
+
+.detail-item strong {
+  color: #808181; /* Couleur de l'étiquette */
+  display: block; /* Étiquette sur une nouvelle ligne */
+  width: 150px; /* Largeur fixe pour l'étiquette */
+  margin-top: -5px; /* Ajustement de la position verticale */
+  margin-left: 6px; /* Ajustement de la position horizontale */
+  white-space: nowrap; /* Empêche le retour à la ligne */
+}
+
+.detail-item span {
+  margin-top: 4px; /* Espacement vers le bas */
+  font-weight: bold; /* Style de la valeur */
+  align-self: flex-start; /* Aligne à gauche */
+  margin-left: 7px; /* Ajustement de la position horizontale */
+  color: black;
+  font-size: 15px;
+}
+
+.str {
+  display: flex; /* Disposition horizontale */
+  justify-content: space-between; /* Espacement égal entre les éléments */
+  font-size: 14px; /* Taille de la police */
+}
+
+
+
+

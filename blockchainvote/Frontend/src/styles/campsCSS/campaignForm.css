@@ -1,0 +1,243 @@
+
+.form-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.form-row {
+    display: flex;
+    justify-content: space-between; /* Espace entre les éléments */
+}
+
+.form-group {
+    flex: 0 0 auto; /* Ne pas forcer les champs à prendre toute la largeur */
+    width: 70%; /* Largeur des champs */
+    margin:  0 -180px; /* Ajuster l'espacement vertical */
+}
+
+.form-group:first-child {
+    margin-right: auto; /* Pousse le premier champ à gauche */
+}
+
+.form-group:last-child {
+    margin-left: 6%; /* Pousse le second champ à droite */
+}
+
+label {
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.required {
+    color: red; /* Couleur rouge pour l'étoile */
+    margin-left: 5px; /* Espace à gauche de l'étoile */
+}
+
+input[type="text"],
+select {
+    width: 100%; /* Prend toute la largeur du conteneur */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus,
+select:focus {
+    border-color: #007BFF;
+    outline: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.formE {
+    max-width: 800px; /* Largeur maximale */
+    margin: 0 auto; /* Centre le formulaire */
+    padding: 20px; /* Espace intérieur */
+    
+    display: flex; /* Utilise flexbox pour l'alignement */
+    justify-content: space-between; /* Espace entre les champs */
+    max-width: 100%; /* Prend toute la largeur de l'écran */
+    margin: 0 auto; /* Centre le formulaire */
+    padding: 20px; /* Espace intérieur */
+
+}
+
+.label-date {
+    margin-left: -180px; /* Espace à gauche pour décaler vers la droite */
+    margin-bottom: 5px; /* Espace sous le label */
+    font-weight: bold; /* Texte en gras */
+
+}
+
+.formGE {
+    margin-bottom: 20px; /* Espace sous le groupe de champs */
+    flex: 1; /* Permet aux champs de grandir également */
+    margin-right: 10px; /* Espace entre les champs */
+}
+
+.Desc {
+    display: flex; /* Aligne le texte et l'étoile sur la même ligne */
+    align-items: center; /* Centre verticalement */
+    margin-bottom: 5px; /* Espace sous le label */
+    font-weight: bold; /* Texte en gras */
+    margin-left: -200px; /* Espace à gauche pour déplacer vers la droite */
+}
+
+textarea {
+    width: calc(100% + 420px); /* Prend toute la largeur de l'écran, ajustez selon vos besoins */
+    margin-left: -100px; /* Déplace le textarea vers la gauche pour compenser */
+    padding: 10px; /* Espace intérieur */
+    border: 1px solid #ccc; /* Bordure grise */
+    border-radius: 4px; /* Coins arrondis */
+    font-size: 16px; /* Taille de la police */
+    box-sizing: border-box; /* Inclut le padding et la bordure dans la largeur totale */
+    resize: none; /* Empêche le redimensionnement */
+    line-height: 1.5; /* Hauteur de ligne pour une meilleure lisibilité */
+    margin-left: -200px; /* Espace à gauche pour déplacer vers la droite */
+}
+
+textarea:focus {
+    border-color: #007BFF; /* Bordure bleue au focus */
+    outline: none; /* Supprime le contour par défaut */
+}
+
+input[type="datetime-local"] {
+    width: 100%; /* Prend toute la largeur */
+    padding: 10px; /* Espace intérieur */
+    border: 1px solid #ccc; /* Bordure grise */
+    border-radius: 4px; /* Coins arrondis */
+    font-size: 16px; /* Taille de la police */
+    box-sizing: border-box; /* Inclut le padding et la bordure dans la largeur totale */
+    transition: border-color 0.3s; /* Transition pour la bordure */
+
+    margin:  0 -187px; /* Ajuster l'espacement vertical */
+}
+
+input[type="datetime-local"]:focus {
+    border-color: #007BFF; /* Bordure bleue au focus */
+    outline: none; /* Supprime le contour par défaut */
+}
+
+.formG {
+    flex: 0 0 auto; /* Ne pas forcer les champs à prendre toute la largeur */
+    width: 75%; /* Largeur des champs */
+    margin:  0 -10px; /* Ajuster l'espacement vertical */
+}
+
+.formG:first-child {
+    margin-right: 50px; /* Espace supplémentaire à droite du premier champ */
+}
+
+.formG:first-child {
+    margin-right: 0px; /* Pousse le premier champ à gauche */
+}
+
+.formG:last-child {
+    margin-left: 30px; /* Pousse le second champ à droite */
+}
+
+
+.label-total {
+    margin-top: 5%;
+    margin-left: -180px; /* Espace à gauche pour décaler vers la droite */
+    margin-bottom: 5px; /* Espace sous le label */
+    font-weight: bold; /* Texte en gras */
+}
+
+
+input[type="text1"],
+input[type="number"] {
+    width: 100%; /* Prend toute la largeur */
+    padding: 10px; /* Espace intérieur */
+    border: 1px solid #ccc; /* Bordure grise */
+    border-radius: 4px; /* Coins arrondis */
+    font-size: 16px; /* Taille de la police */
+    box-sizing: border-box; /* Inclut le padding et la bordure dans la largeur totale */
+    transition: border-color 0.3s; /* Transition pour la bordure */
+    margin:  0 -187px; /* Ajuster l'espacement vertical */
+}
+
+input[type="text1"]:focus,
+input[type="number"]:focus {
+    border-color: #007BFF; /* Bordure bleue au focus */
+    outline: none; /* Supprime le contour par défaut */
+}
+
+
+
+
+.age-range {
+    display: flex; /* Aligne les champs d'âge horizontalement */
+    align-items: center; /* Centre verticalement */
+    margin: 10px 0; /* Espace en haut et en bas */
+    margin:  0 -187px; /* Ajuster l'espacement vertical */
+}
+
+.age-range input {
+    width: 60px; /* Largeur fixe pour les champs d'âge */
+    padding: 10px; /* Espace intérieur pour les champs d'âge */
+    border: 1px solid #ccc; /* Bordure grise */
+    border-radius: 4px; /* Coins arrondis */
+    margin: 0 5px; /* Espace entre les champs d'âge et le texte */
+    box-sizing: border-box; /* Inclut le padding et la bordure dans la largeur totale */
+    transition: border-color 0.3s; /* Transition pour la bordure */
+    width: 10%;
+}
+
+.age-range input:focus {
+    border-color: #007BFF; /* Bordure bleue au focus */
+    outline: none; /* Supprime le contour par défaut */
+}
+
+.age-range span {
+    margin: 0 5px; /* Espace autour du texte "to" */
+    font-weight: bold; /* Met le texte en gras */
+}
+.label-age {
+    margin-top: -3%;
+    margin-left: -180px; /* Espace à gauche pour décaler vers la droite */
+    margin-bottom: 5px; /* Espace sous le label */
+    font-weight: bold; /* Texte en gras */
+}
+.label-gender{
+    margin-top: -3%;
+    margin-left: -85%; /* Espace à gauche pour décaler vers la droite */
+    margin-bottom: 5px; /* Espace sous le label */
+    font-weight: bold; /* Texte en gras */
+}
+#gender{
+    margin-left: -85%; /* Espace à gauche pour décaler vers la droite */
+    margin-bottom: 5px; /* Espace sous le label */
+    font-weight: bold; /* Texte en gras */
+    width: 75%;
+}
+.label-max{
+     margin-top: -3%;
+    margin-left: -105%; /* Espace à gauche pour décaler vers la droite */
+    margin-bottom: 5px; /* Espace sous le label */
+    font-weight: bold; /* Texte en gras */
+}
+
+#maxWins{
+    margin-left: -105%; /* Espace à gauche pour décaler vers la droite */
+    margin-bottom: 5px; /* Espace sous le label */
+    font-weight: bold; /* Texte en gras */
+    width: 76%
+}

@@ -1,0 +1,66 @@
+
+.quick-actions {
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 20px;
+}
+.quick-actions h2{
+    font-size: 23px;
+    padding: 2px;
+    font-weight: bold;
+}
+.action-cards {
+  display: flex;
+  justify-content: space-between;
+}
+
+.action-card {
+  flex: 1;
+  margin: 10px;
+  padding: 20px;
+  text-align: center;
+  
+  /* cursor: pointer; */
+}
+
+.icon {
+  margin-top: -10px;
+  font-size: 24px;
+  margin-bottom: 12px;
+  padding: 15px;
+  border-radius: 15%;
+  width: 35px;  
+  height: 32px; 
+  display: inline-block;
+}
+
+.action-button {
+  transition: background-color 0.3s;
+  background-color: #007bff; /* Couleur du bouton */
+  color: white; /* Couleur du texte du bouton */
+  border: 2px solid transparent;
+  border-radius: 5px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-right: 10px; /* Espace entre les boutons */
+}
+
+.action-button:hover {
+  background-color: #0056b3;
+}
+
+.action-button:not(:disabled) {
+  border-color: #ccc; /* Bordure pour les boutons actifs */
+}
+
+.action-card h3 {
+  margin-left: 12px;
+ margin-top: 5px;
+ margin-bottom: -35px; /* Réduit l'espace en dessous */
+ text-align: center; /* Centre le texte */
+ display: block; /* l'élément se comporte comme un bloc */
+}
+.action-card p {
+  margin-top: 4px; /* Réduit l'espace au-dessus */
+}

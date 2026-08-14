@@ -1,0 +1,32 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.title {
+    font-size: 34px;
+    font-weight: bold;
+    color: #343a40; /* Couleur du texte */
+}
+
+.total-campaigns {
+    font-size: 14px;
+    color: #6c757d; /* Couleur du texte secondaire */
+}
+
+.create-button {
+    padding: 10px 20px;
+    background-color: #007bff; /* Couleur du bouton */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.create-button:hover {
+    background-color: #0056b3; /* Couleur au survol */
+}
+

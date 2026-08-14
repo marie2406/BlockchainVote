@@ -1,0 +1,126 @@
+.recent-campaigns {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin: 20px 0;
+  width: 46%;
+  margin-top: -500px;
+  position: relative;
+  margin-left: 600px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h2 {
+  font-size: 24px;
+  color: #333;
+  font-weight: bold;
+  margin-bottom: 2px;
+}
+
+.campaign-item {
+  margin-bottom: 1px;
+  padding: 5px;
+  background-color: #ffffff;
+}
+
+.campaign-item h3 {
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+}
+
+.status {
+  margin-left: 10px;
+  padding: 3px 6px;
+  border-radius: 4px;
+  font-size: 12px;
+  color: #ffffff;
+}
+
+.status.active {
+  background-color: #a2ecb3; /* Vert pour "Active" */
+  border-radius: 15px;
+  color: darkgreen;
+  margin-bottom: 2%;
+}
+
+.status.upcoming {
+  background-color: #b8bcfc; /* Jaune pour "Upcoming" */
+  border-radius: 15px;
+  color: darkblue;
+  margin-bottom: 2%;
+}
+
+.status.completed {
+  background-color: #b0b1b3; /* Gris pour "Completed" */
+  color: #000;
+  border-radius: 15px;
+  margin-right: 22px;
+  margin-bottom: 2%;
+}
+
+.campaign-item p {
+  margin: 5px 0;
+  color: #666;
+}
+
+.meta {
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  color: #666;
+  margin-top: 10px; /* Ajout d'espacement au-dessus de la ligne meta */
+  border-bottom: 2px solid #d7d7d8; /* Couleur et épaisseur de la bordure */
+}
+
+.meta.no-border {
+  border-bottom: none; /* Pas de bordure pour cette classe */
+}
+
+.emod {
+  margin-right: 4px; /* Espacement entre l'icône et le texte */
+  color: #888; /* Couleur des icônes */
+  font-size: 14px; /* Taille des icônes */
+   margin-top: 10px;
+   margin-bottom: 10px; /* Espacement en bas */
+}
+
+.meta span {
+  font-size: 14px; /* Taille du texte qui suit les icônes */
+  margin-right: 15px; /* Espacement entre les éléments */
+   margin-top: 15px;
+   margin-bottom: 10px; /* Espacement en bas */
+}
+
+ul {
+  list-style-type: none; /* Enlève les puces */
+  padding: 0; /* Enlève le padding par défaut */
+  margin: 0; /* Enlève la marge par défaut */
+}
+
+.campaign-item:last-child p {
+  margin-bottom: 20px; /* Ajustez cette valeur selon vos besoins */
+}
+
+.view-all {
+  background-color: transparent; /* Couleur de fond par défaut */
+  text-decoration: underline; /* Texte souligné */
+  color: blue; /* Couleur du texte */
+  border: none; /* Pas de bordure */
+  padding: 10px 20px; /* Espacement autour du texte */
+  cursor: pointer; /* Pointeur de souris */
+  font-size: 20px;
+  transition: background-color 0.3s, color 0.3s; /* Transition douce */
+}
+
+.view-all:hover {
+  background-color: rgba(173, 216, 230, 0.5); /* Couleur bleu clair très claire */
+  color: rgb(160, 153, 153); /* Changer la couleur du texte en blanc */
+}
+

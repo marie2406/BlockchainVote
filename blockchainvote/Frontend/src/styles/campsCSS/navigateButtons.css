@@ -1,0 +1,27 @@
+.navigation-buttons {
+    display: flex; /* Utilise flexbox pour aligner les boutons */
+    justify-content: space-between; /* Espace entre les boutons */
+    margin: 20px 0; /* Espace en haut et en bas */
+}
+
+.prev-button, .next-button {
+    padding: 10px 20px; /* Espace intérieur */
+    border: 1px solid #ccc; /* Bordure grise */
+    border-radius: 4px; /* Coins arrondis */
+    cursor: pointer; /* Change le curseur au survol */
+    transition: background-color 0.3s; /* Transition pour le fond */
+}
+
+.prev-button:hover, .next-button:hover {
+    background-color: #a8a6a6; /* Couleur de fond au survol */
+}
+
+.next-button {
+    background-color: #007BFF; /* Couleur de fond pour le bouton Next */
+    color: white; /* Couleur du texte */
+    border: none; /* Supprime la bordure pour le bouton Next */
+}
+
+.next-button:hover {
+    background-color: #0056b3; /* Couleur de fond au survol */
+}

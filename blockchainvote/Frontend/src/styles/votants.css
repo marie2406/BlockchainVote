@@ -1,0 +1,108 @@
+/* ==============================
+   CONTENEUR GLOBAL AVEC SCROLL
+   ============================== */
+
+.voters-container {
+    margin-left: 250px;
+    /* pour la sidebar */
+    height: 90vh;
+    overflow-y: auto;
+    /* scroll sur toute la page */
+    background: #f4f6fc;
+    padding: 30px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/* ==============================
+   WRAPPER CENTRÉ (TOUT LE CONTENU)
+   ============================== */
+
+.voters-wrapper {
+    width: 90%;
+    max-width: 1000px;
+    /* limite la largeur max */
+    margin: 0 auto;
+    margin-left: 200px;
+    /* centre horizontal */
+    background: white;
+    padding: 30px 40px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+
+/* ==============================
+   RÉCAP TABLE
+   ============================== */
+
+.voters-summary table,
+.voters-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.voters-summary th,
+.voters-summary td,
+.voters-table th,
+.voters-table td {
+    border: 1px solid #333;
+    padding: 10px;
+    text-align: center;
+}
+
+.voters-summary thead {
+    background: #4e73df;
+    color: white;
+}
+
+
+/* ==============================
+   GRAPHIQUE CENTRÉ
+   ============================== */
+
+.voters-chart {
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+}
+
+
+/* ==============================
+   TABLEAU DÉTAILLÉ SCROLLABLE
+   ============================== */
+
+.voters-table {
+    max-height: 400px;
+    overflow-y: auto;
+    padding-right: 5px;
+}
+
+
+/* ==============================
+   BOUTON IMPRIMER
+   ============================== */
+
+.print-btn {
+    margin: 10px 0;
+    padding: 15px 5px;
+    width: 1100px;
+    margin-left: 150px;
+    background: #1cc88a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.print-btn:hover {
+    background: #333ab0;
+}

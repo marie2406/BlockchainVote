@@ -1,0 +1,69 @@
+
+.allfiltre {
+border-radius: 18px;
+background-color: white; /* Couleur de fond blanche */
+padding: 5px; /* Padding pour le confort */
+}
+
+.header {
+    display: flex;
+    justify-content: space-between; /* Espacement entre le titre et le bouton */
+    align-items: center; /* Alignement vertical */
+    margin-bottom: 20px; /* Marge en bas pour espacer des filtres */
+}
+
+.titre{
+    font-size: 20px;
+    font-weight: bold; /* Met le titre en gras */
+}
+
+.lien {
+    background: none;
+    color: #007bff; /* Couleur du texte */
+    border: none;
+    cursor: pointer;
+    text-decoration: underline; /* Souligné pour indiquer un lien */
+    margin-top: 10px; /* Espacement au-dessus du bouton */
+    text-decoration: none; /* Enlève le soulignement du texte */
+}
+/* Supprimer complètement l'effet de survol */
+.lien:hover {
+    background-color: #939494; /* Pas de changement de couleur au survol */
+    color: white; /* Pas de changement de couleur du texte */
+}
+
+/* Ajustement de la largeur des champs */
+.filter input[type="text"] {
+    width: 250px; /* Largeur pour le champ de recherche */
+}
+
+.filter select {
+    width: 250px; /* Largeur pour le sélecteur de statut */
+}
+
+.date-filter input {
+    width: 200px; /* Largeur pour les sélecteurs de date */
+}
+
+.filters {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: #ffffff; /* Couleur de fond */
+}
+
+.filter {
+    margin-right: 10px;
+}
+
+.filter select,
+.filter input {
+    padding: 10px;
+    border: 1px solid #ced4da; /* Bordure des champs */
+    border-radius: 5px;
+}
+
+.filter input {
+    width: 200px; /* Largeur fixe pour les champs de recherche */
+}

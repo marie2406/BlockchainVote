@@ -1,0 +1,78 @@
+.containDistribution {
+    text-align: center;
+    margin-bottom: 20px;
+    background-color: #f9f9f9;
+    margin-top: 20px;
+}
+
+.Distribution {
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    width: 220px; /* Ajustement de la largeur */
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.winners {
+    background-color: #def3de; /* vert clair */
+}
+
+.non-winners {
+    background-color: #fce2e2; /* rouge clair */
+}
+
+.win-rate {
+    background-color: #d4eaf5; /* bleu clair */
+}
+
+.reward-value {
+    background-color: hsl(0, 0%, 88%); /* violet clair */
+}
+
+.budinfo {
+    margin-top: 20px;
+    font-size: 16px;
+    color: #333;
+}
+
+.Distributiontitle {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+  margin-left: -75%;
+  padding: 30px;
+}
+
+.budinfo {
+  display: flex;
+  /* justify-content: space-between; */
+  align-items: center;
+  padding: 10px 20px;
+  font-family: Arial, sans-serif; /* Police */
+  justify-content: flex-start; /* Changez cela pour aligner à gauche */
+  margin-top: -60px;
+  margin-left: 69%;
+    
+}
+
+.budget,
+.remaining {
+  font-size: 14px;
+  color: #555;
+}
+
+.remaining {
+  margin-left: 20px; /* Espacement entre les deux éléments */
+}
+
+.Distributions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #f9f9f9;
+}
+

@@ -1,0 +1,99 @@
+.campaign-budget-card {
+  margin: 630px 90px;
+  background-color: white; /* Fond blanc */
+  border-radius: 12px; /* Coins arrondis */
+  box-shadow: 4px 4px 15px rgba(0, 0, 0, 0.2); /* Ombre légère */
+  padding: 20px; /* Espacement intérieur */
+  width: 100%; /* Prend toute la largeur */
+  max-width: 400px; /* Largeur maximale */
+  position: absolute; /* Positionnement relatif */
+  z-index: 10;
+  left: 95px;
+ margin-top: 570px;
+}
+
+.flex {
+  display: flex; /* Utilisation de Flexbox */
+  justify-content: space-between; /* Espacement entre les éléments */
+  align-items: center; /* Alignement vertical au centre */
+}
+
+.mb-2 {
+  margin-bottom: 8px; /* Marge inférieure */
+}
+
+.font-semibold {
+  font-weight: 600; /* Poids de police pour le texte */
+}
+
+.text-gray-700 {
+  color: #4a5568; /* Couleur gris foncé */
+}
+
+.text-xs {
+  font-size: 0.75rem; /* Taille de police petite */
+}
+
+.text-green-600 {
+  color: #38a169; /* Couleur verte */
+}
+
+.budget-card {
+  margin-top: 10px; /* Espacement supérieur */
+}
+
+.budget-item {
+  display: flex; /* Flexbox pour chaque élément */
+  justify-content: space-between; /* Espacement entre titre et valeur */
+  align-items: center; /* Alignement vertical au centre */
+  padding: 8px 0; /* Espacement vertical */
+}
+
+.budget-title {
+  display: flex; /* Flexbox pour l'icône et le texte */
+  align-items: center; /* Alignement vertical au centre */
+}
+
+.part-Icon {
+  display: inline-block; /* Pour les icônes */
+  width: 20px; /* Largeur de l'icône */
+  height: 20px; /* Hauteur de l'icône */
+  margin-right: 8px; /* Espacement à droite de l'icône */
+}
+
+.rew-Icon {
+  background-color: #ebf8ff; /* Fond bleu clair */
+  border-radius: 50%; /* Arrondi complet */
+  display: inline-block; /* Pour les icônes */
+  width: 20px; /* Largeur de l'icône */
+  height: 20px; /* Hauteur de l'icône */
+  margin-right: 8px; /* Espacement à droite de l'icône */
+}
+
+.part-Icon {
+  background-color: #f0fff4; /* Fond vert clair */
+  border-radius: 50%; /* Arrondi complet */
+}
+
+.text-gray-800 {
+  color: #2d3748; /* Couleur gris foncé */
+}
+
+.text-gray-500 {
+  color: #a0aec0; /* Couleur gris clair */
+}
+
+.text-sm {
+  font-size: 0.875rem; /* Taille de police petite */
+}
+
+.text-blue-700 {
+  color: #1e40af; /* Couleur bleue */
+}
+
+/* Media Queries pour Responsiveness */
+@media (max-width: 768px) { /* Téléphones */
+  .campaign-budget-card {
+    display: none;
+  }
+}

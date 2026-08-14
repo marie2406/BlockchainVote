@@ -1,0 +1,231 @@
+/* Styles pour le tableau */
+.campaign-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: rgb(247, 244, 244);
+}
+
+.campaign-table th, .campaign-table td {
+    border: 1px solid #ddd;
+    padding: 5px;
+    text-align: left;
+     background-color: white;
+}
+
+.campaign-table th {
+    background-color: #f2f2f2; /* Couleur de fond de l'en-tête */
+    font-weight: bold;
+    color: #333;
+}
+
+/* cible les lignes paires de notre tableau */
+.campaign-table tr:nth-child(even) {
+    background-color: #ffff; /* Couleur de fond des lignes paires */
+     border-top: 2px solid #e7e5e5;
+}
+
+/* cible les lignes impaires de notre tableau */
+.campaign-table tr:nth-child(odd) {
+    background-color: #ffff; /* Couleur de fond des lignes impaires */
+    border-top: 2px solid #e7e5e5; /* Bordure supérieure de 2 pixels */
+}
+
+
+/* Styles pour une ligne de campagne */
+.campaign-row {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    border-bottom: 1px solid #ddd; /* Ligne de séparation */
+    transition: background-color 0.3s;
+}
+
+.campaign-name {
+    flex: 1; /* Prend tout l'espace disponible */
+    color: #1a73e8; /* Couleur du texte */
+    font-weight: bold;
+}
+
+.campaign-dates {
+    color: #666; /* Couleur pour les dates */
+    margin: 0 10px; /* Espace autour des dates */
+}
+
+.campaign-budget {
+    color: #333; /* Couleur pour le budget */
+    margin-right: 10px; /* Espace à droite */
+}
+
+.campaign-participants {
+    color: #666; /* Couleur pour les participants */
+    margin-right: 10px; /* Espace à droite */
+}
+
+.actions {
+    cursor: pointer;
+    padding: 0 5px;
+    text-align: right;
+}
+
+.actions:hover {
+    text-decoration: underline; /* Soulignement au survol */
+}
+
+
+/* Style général pour les statuts */
+table {
+    border-collapse: collapse; /* Fusionne les bordures des cellules */
+    width: 100%; /* Largeur du tableau */
+}
+td {
+    border: 1px solid #ddd; /* Bordure légère pour chaque cellule */
+    padding: 8px; /* Rembourrage interne des cellules */
+}
+.campaign-status i {
+    margin-right: 5px; /* Espacement entre l'icône et le texte */
+}
+
+.campaign-status {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 10px; /* Ajout d'un peu de rembourrage */
+    border-radius: 20px; /* Coins arrondis pour un effet de bouton */
+   font-size: 14px; /* Taille de la police */
+   padding: 3px 6px; 
+   margin-top: 12px;
+   margin-left: 12px;
+   font-weight: bold; /* Texte en gras */
+}
+
+.campaign-status.active {
+    background-color: #e0f7e0; /* Vert clair pour Active */
+    color: rgb(40, 218, 49); /* Couleur du texte pour Scheduled */
+    width: 100px;
+    
+}
+
+.campaign-status.scheduled {
+    background-color: #e1f5fe; /* Bleu clair pour Scheduled */
+    color: rgb(30, 44, 170); /* Couleur du texte pour Scheduled */
+    width: 110px;
+}
+
+.campaign-status.ended {
+    background-color: #e0e0e0; /* Couleur claire pour Ended */
+    color: #030101ff; /* Couleur du texte pour Ended */
+    width: 100px;
+}
+
+.action-menu {
+    position: absolute;
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    width: 200px;
+}
+.carte{
+    margin-right: 120px;
+}
+.action-menu span {
+    display: block;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.action-menu span:hover {
+    background-color: #f0f0f0;
+}
+
+.selection-summary {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    background-color: #e3f2fd; /* Couleur de fond légère pour le résumé */
+    border-radius: 4px;
+    margin-bottom: 10px;
+    margin-top: 15px;
+}
+
+.selection-summary span {
+    font-weight: bold;
+    margin-right: auto; /* Espace entre le texte et les boutons */
+    color: #333; /* Couleur du texte */
+}
+
+.selection-summary button {
+    margin-left: 10px;
+    padding: 8px 12px; /* Augmenter le padding pour un meilleur aspect */
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold; /* Mettre le texte en gras */
+    transition: background-color 0.3s, color 0.3s; /* Effet de transition */
+    background-color: transparent; /* Enlever le fond bleu */
+    color: #2196f3; /* Couleur du texte par défaut */
+    /* border: 2px solid #2196f3; Bordure bleue */
+}
+
+.selection-summary button:hover {
+    background-color: #bbdefb; /* Couleur au survol */
+}
+
+.selection-summary button.export {
+    color: #2196f3; /* Couleur de texte pour Export Selected */
+}
+
+.selection-summary button.delete {
+    color: red; /* Couleur du texte pour Delete Selected */
+    border-color: red; /* Bordure rouge */
+}
+
+.selection-summary button.change-status {
+    color: #4caf50; /* Couleur du texte pour Change Status */
+    border-color: #4caf50; /* Bordure verte */
+}
+
+.dialog {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5); /* Fond semi-transparent */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000; /* Pour s'assurer qu'il est au-dessus des autres éléments */
+}
+
+.dialog-content {
+    background-color: white; /* Fond de la boîte de dialogue */
+    border-radius: 8px; /* Coins arrondis */
+    padding: 20px; /* Espacement interne */
+    width: 400px; /* Largeur de la boîte */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Ombre */
+}
+
+.dialog-actions {
+    display: flex;
+    justify-content: space-between; /* Pour espacer les boutons */
+    margin-top: 20px; /* Espacement au-dessus des boutons */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

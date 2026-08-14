@@ -1,0 +1,50 @@
+.camp {
+  background-color: #fff; /* Fond blanc */
+  border-radius: 12px; /* Coins arrondis */
+  padding: 20px; /* Augmente l'espace intérieur */
+  margin-top: 30px; /* Espace au-dessus du cadrant */
+  width: 518px; /* Augmente la largeur à 800px (ajustez selon vos besoins) */
+  min-height: 430px; /* Définit une hauteur minimale pour le cadrant */
+  margin-bottom: 30px;
+  height: 430px;
+}
+
+.camp h2 {
+  margin-bottom: 10px; /* Réduit l'espace en bas du titre */
+  font-size: 1.4rem; /* Réduit la taille de la police du titre */
+  font-weight: bold;
+}
+
+.citem {
+  display: flex;
+  align-items: center;
+  margin-top: 30px; /* Espace au-dessus du cadrant */
+  margin-bottom: 8px; /* Réduit l'espace entre les items */
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 1.2rem; /* Réduit la taille de la police du titre */
+}
+
+.citem span {
+  width: 12px; /* Définit la largeur du point de statut */
+  height: 12px; /* Définit la hauteur du point de statut */
+  border-radius: 50%; /* Rend le point de statut circulaire */
+  margin-right: 8px; /* Ajoute de l'espace à droite du point de statut */
+  display: inline-block; /* Assure que le point s'affiche correctement comme un bloc en ligne */
+}
+
+.active {
+  background-color: green; /* Définit le fond en vert pour les campagnes actives */
+}
+
+.upcoming {
+  background-color: blue; /* Définit le fond en bleu pour les campagnes à venir */
+}
+
+.completed {
+  background-color: gray; /* Définit le fond en gris pour les campagnes terminées */
+}
+
+.bilan {
+  margin-left: auto; /* Pousse le compteur à droite à l'aide de flexbox */
+  font-weight: bold; /* Rend le texte du compteur en gras */
+}

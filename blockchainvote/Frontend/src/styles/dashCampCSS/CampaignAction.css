@@ -1,0 +1,227 @@
+.campaignAction-container {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin: 20px 0;
+}
+
+.campaignAction-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.Cactions {
+    display: flex;
+    justify-content: space-between;
+    
+   /* justify-content: flex-start;  *//* Changez cela pour aligner à gauche */
+    /* gap: 10px;  *//* Ajoutez un espacement personnalisé entre les éléments */
+    
+}
+
+.Caction-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fffdfd;
+    border: 1px solid rgb(201, 198, 198);  /* pour avoir les bordures noires */
+    border-radius: 5px;
+    padding: 10px;
+    text-align: center;
+    width: 100%; /* largeur selon vos besoins */
+    max-width:  165px; /* Largeur maximale pour chaque action */
+    cursor: pointer;
+
+}
+
+.Caction-item:hover {
+    background-color: #e0e0e0; /* Change de couleur au survol */
+}
+
+.Caction-icon {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+
+.modal-overlay {
+     position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 25px;
+    max-width: 600px; /* largeur maximale */
+    width: 90%; /* Largeur adaptable */
+    height: 95vh; /* hauteur maximale par rapport à l'ecran */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+.cancel-button {
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.create-button {
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.modal-buttons{
+    display: flex;
+    /* justify-content: space-between; */
+    margin-left: 55%;
+   justify-content: flex-start;  /* Changez cela pour aligner à gauche */
+    gap: 10px; /* Ajoutez un espacement personnalisé entre les éléments */
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: -8px;
+}
+
+.modal-header h2 {
+    margin: 0; /* Supprimez la marge par défaut */
+    font-weight: bold; /* Assurez-vous que le titre est bien en évidence */
+}
+
+.close-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 24px;
+    color: #999; /* Couleur de l'icône de fermeture */
+}
+
+.close-button:hover {
+    color: #333; /* Couleur au survol */
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* .form-row {
+    display: flex;
+    justify-content: space-between;
+} */
+
+/* .form-row .form-group {
+    flex: 1;
+    margin-right: 10px;
+} */
+ /* Pas de marge pour le dernier élément */
+/* .form-row .form-group:last-child {
+    margin-right: 0;
+} */
+
+.settings {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 5px;
+    background-color: #f0f8ff; /* Une légère couleur de fond pour la section */
+    border: 1px solid #cce5ff; /* Bordure claire */
+}
+
+.settings-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.settings-header h3 {
+    margin-left: 10px; /* Espacement entre l'icône et le titre */
+    color: #004085; /* Couleur du texte */
+}
+
+.info-icon {
+    color: #007bff; /* Couleur de l'icône d'information */
+    font-size: 20px; /* Taille de l'icône */
+}
+
+.settings ul {
+    list-style-type: disc; /* Style de liste */
+    padding-left: 20px; /* Espacement pour les éléments de liste */
+}
+
+.settings li {
+    margin-bottom: 5px; /* Espacement entre les éléments de liste */
+    color: #0056b3; /* Couleur du texte des éléments de liste */
+}
+
+.pause-modal {
+    padding: 20px;
+}
+
+.confirm-button {
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.icircle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30px; /* Ajustez la taille du cercle */
+    height: 30px; /* Ajustez la taille du cercle */
+    border-radius: 50%; /* Rend le contour circulaire */
+    background-color: rgba(255, 165, 0, 0.2); /* Une couleur de fond légère */
+    margin-right: 10px; /* Espacement entre l'icône et le texte */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

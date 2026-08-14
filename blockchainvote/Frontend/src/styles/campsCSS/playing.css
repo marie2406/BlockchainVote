@@ -1,0 +1,150 @@
+
+/* Playing.css */
+.adwards-contain {
+    padding: 20px;
+    border-radius: 8px;
+    /* background-color: #f9f9f9;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); */
+    margin-bottom: 20px;
+}
+
+.adwards-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.rewardbut{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    margin-top: -10px;
+}
+.delete-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: red;
+    font-size: 24px;
+    margin-top: 10px;
+}
+.delete-button:hover {
+    background: #ccc;
+}
+
+.rewardshead{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    margin-top: 8px;
+}
+
+.adwards-row {
+    display: flex;
+    justify-content: space-between; /* Espace entre les éléments */
+}
+
+.adwards-group {
+    flex: 0 0 auto; /* Ne pas forcer les champs à prendre toute la largeur */
+    width: 50%; /* Largeur des champs */
+    margin:  0 -10px; /* Ajuster l'espacement vertical */
+}
+
+.adwards-group:first-child {
+    margin-right: auto; /* Pousse le premier champ à gauche */
+}
+
+.adwards-group:last-child {
+    margin-left: -5%; /* Pousse le second champ à droite */
+}
+
+.lab {
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+    font-weight: bold;
+    margin-top: -10px;
+}
+
+.required {
+    color: red; /* Couleur rouge pour l'étoile */
+    margin-left: 5px; /* Espace à gauche de l'étoile */
+}
+
+input[type="text"],
+select {
+    width: 100%; /* Prend toute la largeur du conteneur */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus,
+select:focus {
+    border-color: #007BFF;
+    outline: none;
+}
+
+.lab-rew{
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+
+
+input[type="text3"]:focus, input[type="number"]:focus {
+    border-color: #007BFF; /* Bordure bleue au focus */
+    outline: none; /* Supprime le contour par défaut */
+}
+
+.global{
+    background-color: rgb(222, 224, 224);
+    width: 100%;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 10px;
+
+}
+
+
+
+.qr-input-wrapper {
+    display: flex; /* Utiliser flexbox pour aligner l'input et le bouton */
+    align-items: center; /* Centrer verticalement */
+    margin-top: 10px; /* Espacement au-dessus du groupe */
+}
+
+.qr-code-input {
+    border-radius: 8px; /* Coins arrondis */
+    width: 70%; /* Largeur de l'input */
+    padding: 10px; /* Espacement intérieur */
+    border: 1px solid #ccc; /* Bordure grise */
+    margin-right: 10px; /* Espacement entre l'input et le bouton */
+}
+
+.regenerate-button {
+    display: flex; /* Utiliser flexbox pour aligner l'icône et le texte */
+    align-items: center; /* Centrer verticalement */
+    background-color: #d9dadb; /* Couleur du bouton */
+    color: rgb(41, 61, 245); /* Couleur du texte */
+    border: none; /* Pas de bordure */
+    border-radius: 4px; /* Coins arrondis */
+    padding: 10px 20px; /* Espacement intérieur */
+    cursor: pointer; /* Curseur de la souris */
+}
+
+.regenerate-button:hover {
+    background-color: #e7eaee; /* Couleur lors du survol */
+}
+
+.recycle-icon {
+    margin-right: 5px; /* Espacement entre l'icône et le texte */
+}

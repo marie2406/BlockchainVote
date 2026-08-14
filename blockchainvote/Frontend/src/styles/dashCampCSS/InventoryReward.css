@@ -1,0 +1,159 @@
+
+.Inventory-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    margin-top: 3%;
+}
+.Inventory-header h1 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #343a40; /* Couleur du texte */
+}
+
+.Inventorytitle {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.Inventoryrewardbut{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    margin-top: -10px;
+}
+
+.deleteButton:hover {
+    background: #ccc;
+}
+.deleteButton {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: red;
+    font-size: 24px;
+    margin-top: 10px;
+}
+.EditButton:hover {
+    background: #ccc;
+}
+.EditButton {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: rgb(50, 74, 206);
+    font-size: 24px;
+    margin-top: 10px;
+}
+
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.reward-type {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500; /* Ajustez la graisse de la police */
+    color: #4a4a4a; /* Couleur du texte */
+}
+
+.reward-select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ced4da; /* Couleur de la bordure */
+    border-radius: 4px;
+    background-color: white; /* Couleur de fond */
+    font-size: 16px; /* Taille de police */
+    color: #495057; /* Couleur du texte */
+    appearance: none; /* Supprime le style par défaut du navigateur */
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="gray"><path d="M5.23 7.21a.75.75 0 011.06 0L10 10.5l3.71-3.29a.75.75 0 111.06 1.06l-4.25 3.5a.75.75 0 01-1.06 0l-4.25-3.5a.75.75 0 010-1.06z" /></svg>'); /* Flèche vers le bas personnalisée */
+    background-repeat: no-repeat;
+    background-position: right 10px center; /* Positionnement de la flèche */
+    background-size: 12px; /* Taille de la flèche */
+}
+
+.reward-select:focus {
+    border-color: #6c63ff; /* Couleur de bordure au focus */
+    outline: none; /* Supprime le contour par défaut */
+}
+
+
+
+.cancel-button {
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.save-button {
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.modal-actions{
+    display: flex;
+    /* justify-content: space-between; */
+    margin-left: 55%;
+   justify-content: flex-start;  /* Changez cela pour aligner à gauche */
+    gap: 10px; /* Ajoutez un espacement personnalisé entre les éléments */
+}
+
+.notification {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 10px;
+    border: 1px solid #c3e6cb;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.notification-icon {
+    margin-right: 10px;
+}
+
+.notification-close {
+    background: transparent;
+    border: none;
+    font-size: 18px;
+    color: #155724;
+    cursor: pointer;
+}

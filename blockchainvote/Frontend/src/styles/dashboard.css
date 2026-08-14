@@ -1,0 +1,81 @@
+/* ===== VOTES STATS ===== */
+
+.votes-stats {
+    margin-top: 30px;
+}
+
+.votes-stats h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1f2c56;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.votes-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+/* Carte individuelle du candidat */
+
+.vote-card {
+    background: linear-gradient(135deg, #4e73df, #1cc88a);
+    color: #fff;
+    min-width: 150px;
+    flex: 1 1 150px;
+    max-width: 200px;
+    padding: 25px 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+    cursor: default;
+}
+
+.vote-card:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+}
+
+.vote-card h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.vote-card p {
+    font-size: 22px;
+    font-weight: 700;
+    margin: 0;
+}
+
+
+/* Badge dynamique pour mettre en valeur le score */
+
+.vote-badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.2);
+    font-size: 14px;
+    margin-top: 10px;
+    color: #fff;
+}
+
+
+/* Responsive */
+
+@media (max-width: 900px) {
+    .votes-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+    .vote-card {
+        max-width: 250px;
+        width: 80%;
+    }
+}

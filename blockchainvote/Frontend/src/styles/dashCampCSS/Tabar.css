@@ -1,0 +1,21 @@
+
+.tab-bar {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 2px solid #e0e0e0; /* Ligne de séparation */
+}
+
+.tab {
+    cursor: pointer;
+    padding: 10px 15px;
+    transition: color 0.3s, border-bottom 0.3s;
+}
+
+.tab.active {
+    border-bottom: 2px solid #007bff; /* Ligne sous l'onglet actif */
+    color: #007bff;
+    font-weight: bold;
+    background-color: transparent;
+}
+
